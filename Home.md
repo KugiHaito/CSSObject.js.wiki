@@ -1,1 +1,10 @@
-# Welcome to the CSSObject.js wiki!
+# Welcome
+## CSSObject.js wiki!
+
+### Quick start
+
+Let's go learn about this project use.
+
+
+# Welcome again?
+...
